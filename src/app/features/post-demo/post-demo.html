@@ -1,0 +1,23 @@
+<h2>Post Request Demo</h2>
+<button class="btn btn-success" (click)="sendRequest()">Send POST</button>
+
+@if (response){
+
+    <table class="table">
+        <thead class="thead-light">
+            <tr>
+            <th scope="col">User Id</th>
+            <th scope="col">Title</th>
+            <th scope="col">Name</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td scope="row">{{response.userId}}</td>
+                <td>{{response.title}}</td>
+                <td>{{response.name}}</td>
+            </tr>
+
+        </tbody>
+    </table>
+}

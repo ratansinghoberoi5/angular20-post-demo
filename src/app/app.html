@@ -1,0 +1,20 @@
+ <div class="container py-4">
+  <h1 class="mb-4 text-center">Angular 20 + Bootstrap + Interceptor Demo</h1>
+
+  <nav class="nav nav-pills mb-4 justify-content-center">
+    <a class="nav-link" routerLink="" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+    <a class="nav-link" routerLink="post-demo" routerLinkActive="active">Post Demo</a>
+  </nav>
+
+  <router-outlet></router-outlet>
+
+
+  <!-- Global Loader -->
+  @if (loadingService.loading$ | async) {
+    <div class="d-flex justify-content-center align-items-center position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-50">
+      <div class="spinner-border text-light" style="width: 3rem; height: 3rem;" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+    </div>
+  }
+</div>
